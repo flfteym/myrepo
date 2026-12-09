@@ -1,1 +1,1 @@
-FROM mongo:4.2.18
+FROM mongo:4.4.30
